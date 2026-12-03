@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+Thumbs.db
+.DS_Store
+appsettings.local.json
+secrets.json
+.env
+*.key
+history.json
+exports/
